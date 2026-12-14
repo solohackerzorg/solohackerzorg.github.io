@@ -53,6 +53,75 @@ footer .actions{justify-content:center}.fine{font-family:Arial,sans-serif;font-s
 @media(max-width:900px){.hero{grid-template-columns:1fr;padding:52px 0}.portrait img{min-height:0;aspect-ratio:.9}.head{grid-template-columns:1fr;gap:10px}.links{display:none}}
 @media(max-width:640px){h1{font-size:62px}.lead{font-size:20px}.roles{letter-spacing:.1em;line-height:1.9}section{padding:60px 0}.bridge{grid-template-columns:1fr;gap:20px}.bridge .core{margin:0 auto}.columns{grid-template-columns:1fr}.columns article,.columns article:nth-child(even){padding:26px 0;border-left:0}.journey article{grid-template-columns:1fr;gap:8px}.writing a{grid-template-columns:40px 1fr}.arrow{display:none}p{font-size:18px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* Perfect responsive layer: phone, tablet, laptop, desktop, ultrawide */
+:root{--paper:#f6f1e7;--paper2:#eee5d4;--ink:#191611;--muted:#655d4f;--gold:#7c5f14;--line:#d8ccb6}
+html,body{max-width:100%;overflow-x:hidden}
+img{max-width:100%}
+.wrap{width:min(1180px,calc(100% - 48px))}
+.portrait{background:#11100e;padding:14px 14px 0;box-shadow:0 30px 70px rgba(25,22,17,.18);align-self:start}
+.portrait img{aspect-ratio:4/5;min-height:0;height:auto;object-position:50% 16%}
+.caption{color:#d8ccb6;border-bottom:0;padding:13px 2px 14px}
+.hero{align-items:start}
+h1{font-size:clamp(58px,8.2vw,112px)}
+.lead{font-size:clamp(20px,2.2vw,26px)}
+section{padding:clamp(58px,7vw,88px) 0}
+.btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+@media(min-width:1600px){.wrap{width:min(1280px,calc(100% - 96px))}h1{font-size:122px}.lead{font-size:28px}p{font-size:21px}}
+@media(max-width:1180px){.hero{gap:42px}.head{grid-template-columns:160px 1fr}.journey article{grid-template-columns:190px 1fr}}
+@media(max-width:1024px){
+ .wrap{width:calc(100% - 44px)}
+ .hero{grid-template-columns:1.05fr .95fr;gap:36px;padding:56px 0}
+ h1{font-size:clamp(58px,8vw,84px)}
+ .portrait img{aspect-ratio:4/5.2;object-position:50% 14%}
+ .links a{margin-left:18px}
+ .columns article{padding:28px 24px 28px 0}.columns article:nth-child(even){padding-left:24px}
+}
+@media(max-width:860px){
+ .wrap{width:calc(100% - 40px)}
+ nav{padding:20px 0}.links{display:none}
+ .hero{grid-template-columns:1fr;gap:34px;padding:48px 0 52px}
+ .portrait{max-width:620px;width:100%;margin:0 auto}
+ .portrait img{aspect-ratio:4/4.4;object-position:50% 18%}
+ .head{grid-template-columns:1fr;gap:12px;margin-bottom:32px}
+ .num{padding-top:0}
+ .journey article{grid-template-columns:170px 1fr;gap:26px}
+}
+@media(max-width:680px){
+ .wrap{width:calc(100% - 32px)}
+ .logo{font-size:13px;letter-spacing:.14em}
+ .hero{padding:38px 0 44px;gap:30px}
+ .eyebrow{font-size:11px;letter-spacing:.18em;line-height:1.8}
+ h1{font-size:clamp(52px,15vw,68px);margin:18px 0 22px}
+ .lead{font-size:19px;line-height:1.55}
+ .actions{gap:10px;margin-top:24px}.btn{padding:11px 17px;font-size:14px}
+ .roles{margin-top:34px;font-size:12px;letter-spacing:.11em;line-height:2}
+ .portrait{padding:10px 10px 0}
+ .portrait img{aspect-ratio:4/4.15;object-position:50% 15%}
+ .caption{font-size:11px;letter-spacing:.05em}
+ h2{font-size:clamp(38px,11vw,52px)}
+ p{font-size:18px;line-height:1.65}
+ .drop:first-letter{font-size:62px}
+ .bridge{grid-template-columns:1fr;gap:18px;padding:28px 0}.bridge .core{margin:0 auto;padding:15px 30px}
+ .columns{grid-template-columns:1fr}
+ .columns article,.columns article:nth-child(even){padding:26px 0;border-left:0}
+ .columns h3{font-size:27px}
+ .journey article{grid-template-columns:1fr;gap:8px;padding:26px 0}
+ .journey h3{font-size:27px}.journey p{font-size:17px}
+ .quote{font-size:clamp(34px,10vw,48px)}
+ .writing a{grid-template-columns:38px 1fr;gap:16px;padding:24px 0}.arrow{display:none}
+ footer{padding:64px 0 40px}footer .big{font-size:clamp(46px,13vw,64px)}
+}
+@media(max-width:420px){
+ .wrap{width:calc(100% - 28px)}
+ h1{font-size:54px}
+ .actions .btn{flex:1 1 calc(50% - 10px)}
+ .actions .btn.primary{flex-basis:100%}
+ .portrait img{aspect-ratio:4/4.35;object-position:50% 13%}
+ .writing h3{font-size:23px}
+}
+@media(max-width:340px){h1{font-size:47px}.lead{font-size:18px}.btn{font-size:13px;padding:10px 13px}}
+@media(orientation:landscape) and (max-height:560px){.hero{padding:34px 0}.portrait img{aspect-ratio:4/3.4;object-position:50% 22%}h1{font-size:58px}}
 </style></head><body><div class="wrap">
 <nav><a class="logo" href="#">MUHAMMAD NASEER</a><div class="links"><a href="#astriv">ASTRIV</a><a href="#work">Work</a><a href="#journey">Journey</a><a href="#writing">Writing</a><a href="#contact">Contact</a></div></nav>
 
