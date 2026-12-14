@@ -1,43 +1,126 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
-    <link rel="icon" href="hagen/classic-version/images/fav.png" type="image/png">
-    <style>
-        body, html {
-            margin: 0;
-            padding: 0;
-            width: 100%;
-            height: 100%;
-            overflow: hidden;
-        }
-        #fullscreen-iframe {
-            border: none;
-            width: 100%;
-            height: 100%;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Naseer | Technologist, Educator, Founder, Director</title>
+<meta name="description" content="Muhammad Naseer is Founder and Chairperson of ASTRIV, working across artificial intelligence, cybersecurity and education technology in Islamabad, Pakistan.">
+<meta property="og:title" content="Muhammad Naseer">
+<meta property="og:description" content="Technologist · Educator · Founder · Director. Building the bridge between students and companies.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://solohackerzorg.github.io/">
+<link rel="icon" href="https://github.com/solohackerzorg.png">
+<style>
+:root{--bg:#07090d;--panel:#0d1117;--line:#232a35;--text:#f0f6fc;--muted:#a7b0bc;--cyan:#22d3ee;--gold:#fbbf24;--green:#34d399;--violet:#a78bfa}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,Arial,Helvetica,sans-serif;line-height:1.75;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(circle at 85% 0%,rgba(34,211,238,.14),transparent 34%),radial-gradient(circle at 0% 45%,rgba(251,191,36,.08),transparent 30%);pointer-events:none}
+a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{width:min(1120px,92%);margin:auto;position:relative}
+nav{display:flex;justify-content:space-between;align-items:center;padding:26px 0;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(7,9,13,.88);backdrop-filter:blur(14px);z-index:10}
+.logo{font-weight:800;letter-spacing:.14em}.logo span{color:var(--gold)}
+.links{display:flex;gap:26px;font-size:14px}.links a{margin-left:26px}.links a{color:var(--muted)}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center;padding:92px 0 76px}
+.eyebrow{color:var(--cyan);letter-spacing:.24em;font-size:13px;font-weight:800}
+h1{font-size:clamp(52px,8vw,96px);line-height:.98;letter-spacing:-.04em;margin:20px 0}
+h1 em{font-style:normal;color:var(--gold)}
+.lead{font-size:clamp(19px,2.4vw,25px);color:#d6dde6;max-width:760px}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.btn{padding:13px 22px;border:1px solid var(--line);border-radius:999px;color:var(--text);font-weight:700}
+.btn.primary{background:var(--gold);color:#111;border-color:var(--gold)}
+.portrait{border:1px solid var(--line);border-radius:28px;padding:14px;background:var(--panel)}
+.portrait img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:20px;filter:grayscale(100%) contrast(1.05);display:block}
+.portrait p{padding:16px 6px 6px;color:var(--muted);font-size:15px}
+.bridge{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:center;padding:30px;border:1px solid var(--line);border-radius:24px;background:rgba(13,17,23,.82);margin-bottom:84px;text-align:center}
+.bridge strong{font-size:20px}.bridge .core{color:#111;background:var(--gold);padding:18px 34px;border-radius:16px;font-size:26px;letter-spacing:.12em}
+.bridge small{display:block;color:var(--muted);margin-top:4px}
+section{padding:72px 0;border-top:1px solid var(--line)}
+.kicker{color:var(--gold);letter-spacing:.22em;font-size:13px;font-weight:800}
+h2{font-size:clamp(36px,5vw,58px);line-height:1.08;letter-spacing:-.03em;margin:16px 0 24px;max-width:850px}
+p{color:#cbd5df;font-size:18px;max-width:880px;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:36px}
+.item{border-top:2px solid var(--cyan);padding-top:20px}.item:nth-child(2){border-color:var(--violet)}.item:nth-child(3){border-color:var(--green)}.item:nth-child(4){border-color:var(--gold)}
+.item h3{font-size:23px;margin-bottom:8px}.item p{font-size:16px}
+.quote{font-size:clamp(28px,4vw,44px);line-height:1.3;font-weight:750;max-width:950px}
+.quote span{color:var(--gold)}
+.writing a{display:block;padding:22px 0;border-bottom:1px solid var(--line);color:var(--text);font-size:22px;font-weight:700}
+.writing small{display:block;color:var(--muted);font-size:15px;font-weight:400;margin-top:4px}
+footer{padding:70px 0 44px;border-top:1px solid var(--line);text-align:center}
+footer .big{font-size:clamp(34px,6vw,64px);font-weight:850;letter-spacing:-.03em}
+footer p{margin:16px auto}
+.reveal{animation:rise .8s ease both}@keyframes rise{from{opacity:.25;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(max-width:820px){.links{display:none}.hero{grid-template-columns:1fr;padding-top:56px}.bridge{grid-template-columns:1fr}.grid{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
-    <iframe id="fullscreen-iframe" src="hagen/classic-version/dark-wrapper.html"></iframe>
+<div class="wrap">
+<nav><div class="logo">MUHAMMAD <span>NASEER</span></div><div class="links"><a href="#astriv">ASTRIV</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#writing">Writing</a><a href="#contact">Contact</a></div></nav>
 
-    <script>
-        const iframe = document.getElementById('fullscreen-iframe');
-        
-        // This code is Originally Written by CyberElectron
-        iframe.onload = () => {
-            if (iframe.requestFullscreen) {
-                iframe.requestFullscreen();
-            } else if (iframe.mozRequestFullScreen) {
-                iframe.mozRequestFullScreen();
-            } else if (iframe.webkitRequestFullscreen) {
-                iframe.webkitRequestFullscreen();
-            } else if (iframe.msRequestFullscreen) {
-                iframe.msRequestFullscreen();
-            }
-        };
-    </script>
+<header class="hero">
+<div>
+<div class="eyebrow">TECHNOLOGIST · EDUCATOR · FOUNDER · DIRECTOR</div>
+<h1>Pakistan does not have a talent problem. It has a <em>bridge problem.</em></h1>
+<p class="lead">I am Muhammad Naseer, Founder and Chairperson of ASTRIV. I work across artificial intelligence, cybersecurity and education technology to connect students, schools and companies that should never have been separated.</p>
+<div class="actions"><a class="btn primary" href="#contact">Work with me</a><a class="btn" href="https://www.linkedin.com/in/realmuhammadnaseer">LinkedIn</a><a class="btn" href="https://github.com/solohackerzorg">GitHub</a><a class="btn" href="https://www.hackerrank.com/profile/realnaseerkhan">HackerRank</a></div>
+</div>
+<div class="portrait"><img src="https://github.com/solohackerzorg.png" alt="Muhammad Naseer"><p>Founder and Chairperson, ASTRIV<br>Islamabad, Pakistan</p></div>
+</header>
+
+<div class="bridge reveal"><div><strong>Students and Schools</strong><small>Learning, direction and foundation</small></div><div class="core">ASTRIV</div><div><strong>Companies and Careers</strong><small>Real work and real opportunity</small></div></div>
+
+<section id="astriv" class="reveal">
+<div class="kicker">ASTRIV</div>
+<h2>One ecosystem. One bridge. Always in continuity and learning.</h2>
+<p>ASTRIV, the Academy of Science, Technology &amp; Research for Innovative Vision, is a full education and technology ecosystem based in Islamabad. It is not a single application and it is not a school with software attached. It connects the whole journey from a child's first classroom to a student's career decision, from a school's daily operations to a company's search for people who can do real work.</p>
+<div class="grid">
+<div class="item"><h3>ASTRIV School System</h3><p>A Montessori and primary school centred on reading, project based learning, STEAM, coding, character and leadership. Children should learn to ask better questions, not only repeat correct answers.</p></div>
+<div class="item"><h3>Gradentia AI</h3><p>Career direction being built to replace guesswork and family pressure with evidence, suitable paths and practical learning roadmaps for students, parents and schools.</p></div>
+<div class="item"><h3>Vision Forge and institutional software</h3><p>Adaptive learning pathways and parent visibility, alongside offline first school management, double entry fee ledgers, automated date sheets and print ready academic documents.</p></div>
+<div class="item"><h3>Knowledge Nexus, NextEdge and agency practice</h3><p>Digital media, automation and publishing, together with agency work across AI, software, cloud, cybersecurity, growth, strategy and business registration.</p></div>
+</div>
+</section>
+
+<section id="work" class="reveal">
+<div class="kicker">SELECTED WORK</div>
+<h2>I build systems, then I test whether they deserve trust.</h2>
+<p>The clearest proof of the mission is ASTRIV itself, where school, career guidance, adaptive learning, institutional software, publishing, community careers and agency work are being built as one connected system instead of isolated projects.</p>
+<p>Security research asks whether a system can survive someone patient pulling at its edges. AI quality work asks whether a confident answer is actually correct. Writing asks whether public claims deserve belief. Different fields, same discipline: verify before trusting.</p>
+</section>
+
+<section id="experience" class="reveal">
+<div class="kicker">EXPERIENCE AND EDUCATION</div>
+<h2>Between building, questioning, teaching and securing.</h2>
+<p>At Turing, I evaluate AI model outputs and Android ecosystem AI experiences for accuracy, reasoning quality and factual reliability. At ASTRIV, I lead the team and ecosystem while lecturing and mentoring students trying to enter technology without connections or gatekeeping.</p>
+<p>Through VoiD Phantoms, HackerOne testing and confidential OSINT and development work with government and semi government organisations, I study how systems fail under pressure. Earlier work with HackerRank sharpened the analytical side, where problem solving, data and software engineering had to operate together.</p>
+<p>I studied computer science at Virtual University of Pakistan after intermediate education at Punjab Group of Colleges. Formal training in <a href="https://www.coursera.org/account/accomplishments/specialization/XMXLAK8UKS6G">data science</a>, <a href="https://www.coursera.org/account/accomplishments/records/LA3N4MZEUFWD">machine learning</a> and <a href="https://www.coursera.org/account/accomplishments/verify/9T9KKE8VHAA8">supervised learning</a> supports the work, while verified practice in <a href="https://www.hackerrank.com/certificates/f8eaec836ea0">software engineering</a>, <a href="https://www.hackerrank.com/certificates/5c3a7630d9de">React</a>, <a href="https://www.hackerrank.com/certificates/fadd77ea847f">advanced SQL</a> and <a href="https://www.hackerrank.com/certificates/dcb17d297732">problem solving</a> keeps the claims checkable.</p>
+</section>
+
+<section class="reveal"><p class="quote">“I don't do drama. I decode systems, break illusions, and <span>build what's next.</span>”</p></section>
+
+<section id="writing" class="reveal">
+<div class="kicker">WRITING</div>
+<h2>I write what others soften.</h2>
+<p>On LinkedIn, I write about Pakistan's digital economy, freelancing, education, careers and artificial intelligence. Who gets to earn, learn and build with technology in this country, and who is left outside while institutions celebrate progress?</p>
+<div class="writing">
+<a href="https://www.linkedin.com/pulse/30-days-expose-pakistans-digital-fraud-muhammad-n-huizf/">30 Days to Expose Pakistan's Digital Fraud<small>IT exports, freelancing, payments and the distance between policy and reality.</small></a>
+<a href="https://www.linkedin.com/feed/update/urn:li:activity:7436606031830413312/">Why Millions of Pakistanis Are Stuck in the Wrong Careers<small>Career decisions made by pressure instead of evidence.</small></a>
+<a href="https://www.linkedin.com/feed/update/urn:li:activity:7401113553039986688/">Why Being Talented Isn't Enough in Pakistan<small>When the system rewards access more than ability.</small></a>
+<a href="https://www.linkedin.com/feed/update/urn:li:activity:7398572540979261441/">Authority Over Friendship<small>Leadership, boundaries and teams that actually function.</small></a>
+</div>
+</section>
+
+<footer id="contact">
+<div class="kicker">WORK WITH ME</div>
+<div class="big">Remove the gap.<br>Build the bridge.</div>
+<p>I am open to serious conversations with schools, companies, founders and institutions working on education, artificial intelligence, software, cybersecurity and the connection between students and real opportunity.</p>
+<div class="actions" style="justify-content:center"><a class="btn primary" href="https://www.linkedin.com/in/realmuhammadnaseer">Connect on LinkedIn</a><a class="btn" href="https://github.com/solohackerzorg">GitHub</a></div>
+<p style="margin-top:44px;font-size:14px">Muhammad Naseer · Founder and Chairperson, ASTRIV · Islamabad, Pakistan<br>Build. Break. Learn. Improve.</p>
+</footer>
+</div>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
 </body>
 </html>
