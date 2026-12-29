@@ -122,8 +122,11 @@ section{padding:clamp(58px,7vw,88px) 0}
 }
 @media(max-width:340px){h1{font-size:47px}.lead{font-size:18px}.btn{font-size:13px;padding:10px 13px}}
 @media(orientation:landscape) and (max-height:560px){.hero{padding:34px 0}.portrait img{aspect-ratio:4/3.4;object-position:50% 22%}h1{font-size:58px}}
+.menu-btn{display:none;background:none;border:1px solid var(--ink);border-radius:999px;padding:9px 18px;font-family:Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:.12em;color:var(--ink);cursor:pointer;min-height:44px}
+.menu-btn:focus-visible,.links a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:900px){nav{flex-wrap:wrap}.menu-btn{display:inline-flex;align-items:center}.links{order:3;width:100%;flex-direction:column;padding:14px 0 6px;border-top:1px solid var(--line);margin-top:16px}.links.open{display:flex}.links a{margin:0;padding:12px 2px;font-size:16px;border-bottom:1px solid var(--line)}.links a:last-child{border-bottom:0}}
 </style></head><body><div class="wrap">
-<nav aria-label="Main"><a class="logo" href="#">MUHAMMAD NASEER</a><div class="links"><a href="#astriv">ASTRIV</a><a href="#work">Work</a><a href="#journey">Journey</a><a href="#writing">Writing</a><a href="#contact">Contact</a></div></nav>
+<nav aria-label="Main"><a class="logo" href="#">MUHAMMAD NASEER</a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">MENU</button><div class="links" id="nav-links"><a href="#astriv">ASTRIV</a><a href="#work">Work</a><a href="#journey">Journey</a><a href="#writing">Writing</a><a href="#contact">Contact</a></div></nav>
 
 <header class="hero">
 <div>
@@ -189,5 +192,12 @@ section{padding:clamp(58px,7vw,88px) 0}
 <script>
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.08});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+<script>
+(function(){var b=document.querySelector('.menu-btn'),l=document.getElementById('nav-links');if(!b||!l)return;
+function set(open){l.classList.toggle('open',open);b.setAttribute('aria-expanded',String(open));b.setAttribute('aria-label',open?'Close menu':'Open menu');b.textContent=open?'CLOSE':'MENU';}
+b.addEventListener('click',function(){set(!l.classList.contains('open'));});
+l.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&l.classList.contains('open')){set(false);b.focus();}});})();
 </script>
 </body></html>
