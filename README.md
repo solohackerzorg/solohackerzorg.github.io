@@ -21,6 +21,8 @@ Live site: https://solohackerzorg.github.io/
 - PR Tracker Pro, pull request action queue: https://solohackerzorg.github.io/pr-tracker/
 - CertVerify, signed certificate verification: https://solohackerzorg.github.io/certverify/
 - ScamCheck Pakistan, scam message checker: https://solohackerzorg.github.io/scamcheck-pakistan/
+- OrphanDNS, subdomain takeover monitor: https://solohackerzorg.github.io/orphandns/
+- LeakLynx, secrets scanner: https://solohackerzorg.github.io/leaklynx/
 - COMSATS Lost and Found: https://solohackerzorg.github.io/comsats-lost-and-found/
 - ASTRIV ecosystem overview: https://solohackerzorg.github.io/astriv/
 
