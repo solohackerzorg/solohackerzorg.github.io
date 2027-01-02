@@ -25,6 +25,8 @@ Live site: https://solohackerzorg.github.io/
 - LeakLynx, secrets scanner: https://solohackerzorg.github.io/leaklynx/
 - COMSATS Lost and Found: https://solohackerzorg.github.io/comsats-lost-and-found/
 - ASTRIV ecosystem overview: https://solohackerzorg.github.io/astriv/
+- Disclosure Kit, vulnerability disclosure workspace: https://solohackerzorg.github.io/disclosure-kit/
+- JOSE Guard, JWT auth guard for editors and CI: https://github.com/solohackerzorg/jose-guard
 
 ## Run locally
 
